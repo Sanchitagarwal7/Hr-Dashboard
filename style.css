@@ -1,0 +1,185 @@
+body {
+    background-color: #ce3d3d;
+    font-family: "TASA Orbiter", sans-serif;
+    margin: 0;
+}
+
+#navbar {
+    background-color: black;
+    color: #fff;
+}
+
+#navbar > ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+
+#navbar > ul span {
+    margin-right: 10px;
+}
+
+.empl_card {
+    height: auto;
+    width: 100%;
+    max-width: 300px;
+    position: relative;
+    display: inline-block;
+    border: 2px solid black;
+    padding: 20px;
+    margin: 10px;
+    background-color: rgb(251, 244, 236);
+    border-radius: 10px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-sizing: border-box;
+}
+
+.empl_card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card_row {
+    padding: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.empl_card > img {
+    height: 100px;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+
+#icons {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    gap: 10px;
+}
+
+#stars,
+#star_box {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+}
+
+.red_star {
+    color: #ce3d3d;
+}
+
+.yellow_star {
+    color: #eec80c;
+}
+
+.emp,
+.emp_name,
+.emp_age,
+.emp_depart,
+.emp_stars {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5px;
+}
+
+#search_field {
+    all: unset;
+    position: relative;
+    background-color: inherit;
+    color: inherit;
+    border-radius: 20px;
+    margin-right: 10px;
+    padding: 10px;
+    width: 100%;
+    max-width: 250px;
+    box-sizing: border-box;
+}
+
+#submit_btn {
+    all: unset;
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    color: beige;
+    background-color: inherit;
+    padding: 5px;
+    border-radius: 50%;
+}
+
+
+.eye {
+    all: unset;
+    cursor: pointer;
+}
+
+.eye:hover {
+    color: #ce3d3d;
+}
+
+@media (max-width: 480px) {
+    .empl_card {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .empl_card > img {
+        height: 80px;
+    }
+
+    #navbar > ul {
+        padding: 5px;
+    }
+
+    #search_field {
+        max-width: 150px;
+        padding: 8px;
+    }
+
+    #dashboard_icon{
+        padding-left: 0;
+        margin-right: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    #navbar > ul {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .card_row {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .empl_card {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    #search_field {
+        max-width: 200px;
+    }
+
+    #submit_btn {
+        display: none;
+    }
+
+    #dashboard_icon{
+        padding-left: 0;
+        margin-right: 35px;
+    }
+}
